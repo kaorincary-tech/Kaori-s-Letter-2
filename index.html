@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaori's Letter 2</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(to bottom right, #f8f0f4, #e6a1b3, #f8c9d6);
+            color: #5a2a47;
+            margin: 0;
+            padding: 0;
+            background-image: url('Cutedaw.gif');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.7);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+        h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            color: #c84663;
+            animation: glow 2s infinite alternate ease-in-out;
+        }
+        p {
+            font-size: 20px;
+            line-height: 1.8;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 2s ease-in-out forwards;
+        }
+        p:nth-child(2) {
+            animation-delay: 1s;
+        }
+        p:nth-child(3) {
+            animation-delay: 2s;
+        }
+        p:nth-child(4) {
+            animation-delay: 3s;
+        }
+        .highlight {
+            color: #c84663;
+            font-weight: bold;
+        }
+        .footer {
+            margin-top: 20px;
+            font-style: italic;
+            color: #80516b;
+            opacity: 0;
+            animation: fadeIn 2s ease-in forwards 4s;
+        }
+
+        .spacer {
+            height: 100px;
+        }
+
+        .envelope {
+            margin-top: 30px;
+            cursor: pointer;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .envelope:hover {
+            transform: scale(1.1);
+        }
+
+        .letter {
+            display: none;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: letterAnimation 1s forwards;
+        }
+
+        .letter img {
+            max-width: 100%;
+            height: auto;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeUp {
+            0% {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes glow {
+            0% {
+                text-shadow: 0 0 10px #c84663, 0 0 20px #c84663, 0 0 30px #e17091;
+            }
+            100% {
+                text-shadow: 0 0 20px #e17091, 0 0 30px #e6a1b3, 0 0 40px #ffc0cb;
+            }
+        }
+
+        @keyframes letterAnimation {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="spacer"></div>
+    <div class="container">
+        <h1>Untitled</h1>
+        <p>
+            The wind whistles past my ears.<br>
+            Closing my eyes, I lose all my fears.<br>
+            The waves crash into the rocks.<br>
+            Out here there is no time on my clock.
+       </p>
+        <p>
+            The serenity I feel here just soothes my mind.<br>
+            A peaceful day so hard to find.<br>
+            The breeze just calms my soul.<br>
+            Helps me think about what is my life's goal.
+        </p>
+        <p>
+            I then look out over the ocean,<br>
+            And it feels like my life has lost its commotion.<br>
+            The sun sets down over the clouds.<br>
+            But the orange glow around makes me proud.
+        </p>
+         <p>
+            I sit and wonder where life will go,<br>
+            But right now all I want is for time to slow.<br>
+            To enjoy this moment and feel free,<br>
+            To clear my mind and find some glee.
+        </p>
+        <p>
+            It's days like these I truly treasure.<br>
+            Amazing nights and beautiful weather.<br>
+            It may not seem like much.<br> 
+            But it's moments like these I want to clutch.
+        </p>
+         <p>
+            For once I feel like life is bliss.<br>
+            So many hard days in which my happiness was missed.<br>
+            I could get lost listening to the waves.<br>
+            Listening to the birds and watching how the clouds behave.
+        </p>
+         <p>
+            I could close my eyes and fade into the night.<br>
+            The tranquility I feel helps me win the fight.<br> 
+            As the waves keep crashing into the rocks,<br>
+            I feel the happiness in my heart become unlocked.
+        </p>
+         <p>
+            The day is drawing to a close.<br>
+            The peacefulness I feel right now I'll only know.<br>
+            Right now my mind is finally clear.<br>
+            It's time to go as the night draws near.
+        </p>
+        
+        <div class="footer">
+            Cary, your number 1 supporter.
+        </div>
+
+        <!-- Envelope to reveal or hide the letter -->
+        <div class="envelope" onclick="toggleLetter()">
+            <img src="https://img.icons8.com/ios/452/open-envelope.png" alt="Envelope" width="100px" />
+        </div>
+
+        <!-- Hidden Letter with Image -->
+        <div class="letter" id="letter">
+            <p>Kaori's letter,</p>
+            <p>I'm still cannot believe at all that I met someone like you</p>
+            <p>The vibes and all, your presence makes me happy again</p>
+            <p>Someone's daughter brings back my long lost genuine smile and laughter</p>
+            <p>I'm grateful and happy I'll never stop making something for u everyday</p>
+            <p>Cary</p>
+            <p>I woke up early because my dream was like a nightmare for me</p>
+            <p>It was just a nightmare that meeting you was only a dream</p>
+            <p>When I woke up I checked my messenger to confirm that its actually real and yes it is real and I just laughed lol</p>
+            <!-- Image inside the letter -->
+            <img src="Cutedaw1.gif" alt="Romantic Picture" />
+        </div>
+    </div>
+    <div class="spacer"></div>
+
+    <script>
+        // Function to toggle the visibility of the letter
+        function toggleLetter() {
+            var letter = document.getElementById('letter');
+            // Toggle the display of the letter
+            if (letter.style.display === 'block') {
+                letter.style.display = 'none';
+            } else {
+                letter.style.display = 'block';
+                letter.style.animation = 'letterAnimation 1s forwards'; // Reapply animation when opened
+            }
+        }
+    </script>
+</body>
+</html>
